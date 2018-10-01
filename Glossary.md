@@ -1,4 +1,4 @@
-##Glossary
+## Glossary
 Description of term and abbreviations used in documentation (ordered alphabetically):
  - A/U link: app link (for Android) / universal link (for iOS) 
  - CASE mobile: CASE is supporting authentication of user & authorization of transactions using smartphone. Term 'CASE mobile' is used to refer mobile application that is able to communicate with CASE. 
