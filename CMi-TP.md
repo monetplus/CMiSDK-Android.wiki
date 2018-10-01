@@ -2,7 +2,7 @@ CMi TP module is used by TPA to communicate CM (with integrated CMi CM module).
 CMi SDK for iOS is using URI request for communication with CM and universal links feature of iOS.
 
 ## Sequence diagram
-![sequence](img/tp_seq.png "Sequence diagram")
+![sequence](https://github.com/monetplus/CMiSDK-Android/blob/master/docs/img/tp_seq.png "Sequence diagram")
 
 ## Request
 
