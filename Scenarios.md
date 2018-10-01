@@ -8,7 +8,7 @@ It's very common, that applications require some form of logging in, before user
 CASE mobile will handle whole login process. If user approves login operation, CASE mobile will get access token (or authentication code) from MEP and pass it back to TPA. User can also reject login operation. It that case, CASE mobile will return error code to TPA.
 
 After TPA got token (or code) from MEP, it can access resources that require authentication.
-![login_scenario](img/cmi_authentication_seq.png "Authentication scenario")
+![login_scenario](https://github.com/monetplus/CMiSDK-Android/blob/master/docs/img/cmi_authentication_seq.png "Authentication scenario")
 
 ## Authorize transaction using CASE mobile
 Some of operations initialized from TPA may require additional authorization from user. Backend service of TPA should initialize operation in MEP system and send ID (called mepId) of such operation back to TPA.
@@ -18,4 +18,4 @@ With mepId, TPA can redirect user to CASE mobile application (using method of CM
 After user authorizes or rejects operation in CASE mobile, TPA will receive response with result code. It should check if operation was approved or rejected with its backend server using same mepId.
 
 Usage of A/U links also made possible that TPA's backend can also return whole URL, that will be used by TPA to open CASE mobile directly (without using CMi TP component). 
-![trx_scenario](img/cmi_authorization_seq.png "Authentication scenario")
+![trx_scenario](https://github.com/monetplus/CMiSDK-Android/blob/master/docs/img/cmi_authorization_seq.png "Authentication scenario")
