@@ -4,7 +4,7 @@ CMi SDK v4 consist of 3 components:
 - CMi CM - case mobile module - used by Case Mobile application to process requests from TPA, communicate with MEP and return responses to TPA
 
 ## Components
-![components](img/components.png "Components")
+![components](https://github.com/monetplus/CMiSDK-Android/blob/master/docs/img/components.png "Components")
 
 ## Interapp Communication
 Fourth generation of CASE Mobile integration SDK with revised inter-app communication based on app links and universal links.
