@@ -1,4 +1,3 @@
-# CMi SDK
 CMi SDK allows multiple mobile apps (provided by group companies and 3rd parties - partners) to use federated identification, authentication and authorization features of the CASE mobile application.
 
 This approach has multiple business benefits:
@@ -8,7 +7,7 @@ This approach has multiple business benefits:
 
 With CASE mobile handling all communication with the FS ecosystem, other applications (hereinafter also as “TPA(s)) do not need to bother with implementation details of the FS backends, do not need to handle activation and other processes related to the lifecycle of the activated mobile app, and - most importantly - do not need to synchronize their lifecycles with releases the security infrastructure. The CMi SDK is designed as the single point of contact between TPAs and the FS ecosystem.
 
-##Purpose of this documentation
+## Purpose of this documentation
 This documentation describes the CMi SDK provided by Monet+ and Ahead iTec to developers of applications that use the ID services of CASE mobile. This documention will be subject to further changes as the CASE mobile evolve. 
 This documention does not describe any business and organizational aspects of the “TPA onboarding process”. 
 
